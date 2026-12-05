@@ -1,0 +1,3016 @@
+{
+  "Stage I": {
+    "e81": {
+      "center_gene": "ALB",
+      "members": [
+        "ALB",
+        "APOH",
+        "EGF",
+        "HRG",
+        "KNG1",
+        "PLG",
+        "TRPM2"
+      ]
+    },
+    "e90": {
+      "center_gene": "ALOX5",
+      "members": [
+        "ALOX5",
+        "PLA2G4A",
+        "PTGS1",
+        "PTGS2"
+      ]
+    },
+    "e174": {
+      "center_gene": "ATP6V0A4",
+      "members": [
+        "ATP6V0A4",
+        "ATP6V1C2",
+        "ATP6V1G3"
+      ]
+    },
+    "e181": {
+      "center_gene": "AURKA",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "CCNB2",
+        "CDC20",
+        "CDCA8",
+        "CDK1",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "MAD2L1",
+        "PLK1",
+        "TACC1",
+        "TOP2A",
+        "TPX2",
+        "UBE2C"
+      ]
+    },
+    "e182": {
+      "center_gene": "AURKB",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CDC20",
+        "CDK1",
+        "CENPF",
+        "CENPM",
+        "CENPU",
+        "ESPL1",
+        "HK2",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "KNTC1",
+        "MAD2L1",
+        "PLK1",
+        "PTTG1",
+        "SPC24",
+        "SPC25",
+        "TACC1",
+        "TPX2",
+        "UBE2C"
+      ]
+    },
+    "e211": {
+      "center_gene": "BIRC5",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPM",
+        "CENPU",
+        "ESPL1",
+        "KIF20A",
+        "KIF2C",
+        "MAD2L1",
+        "SPC25"
+      ]
+    },
+    "e229": {
+      "center_gene": "BUB1",
+      "members": [
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPM",
+        "ESPL1",
+        "HK2",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "KNTC1",
+        "MAD2L1",
+        "NEK2",
+        "PLK1",
+        "SPC25",
+        "TOP2A"
+      ]
+    },
+    "e263": {
+      "center_gene": "C7",
+      "members": [
+        "C7",
+        "CCR5",
+        "CCR7",
+        "CXCL1",
+        "CXCL13",
+        "CXCL8",
+        "CXCR3"
+      ]
+    },
+    "e271": {
+      "center_gene": "CACNA2D3",
+      "members": [
+        "CACNA2D3",
+        "CACNB3",
+        "HPCA"
+      ]
+    },
+    "e276": {
+      "center_gene": "CALCA",
+      "members": [
+        "CALCA",
+        "CALCRL",
+        "RAMP3"
+      ]
+    },
+    "e316": {
+      "center_gene": "CCNA2",
+      "members": [
+        "CCNA2",
+        "CCNB2",
+        "CCNE1",
+        "CDC20",
+        "CDC6",
+        "CDK1",
+        "CDKN3",
+        "CDT1",
+        "E2F1",
+        "MYBL2",
+        "ORC1",
+        "PLK1",
+        "UBE2C"
+      ]
+    },
+    "e317": {
+      "center_gene": "CCNB2",
+      "members": [
+        "AURKA",
+        "CCNA2",
+        "CCNB2",
+        "CDC20",
+        "CDC6",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CDKN3",
+        "CENPM",
+        "KIF11",
+        "KIF2C",
+        "KNTC1",
+        "MAD2L1",
+        "MYBL2",
+        "PLK1",
+        "SPC25"
+      ]
+    },
+    "e323": {
+      "center_gene": "CCR5",
+      "members": [
+        "C7",
+        "CCL19",
+        "CCL21",
+        "CCL4",
+        "CCL4L2",
+        "CCR5",
+        "CXCL1",
+        "CXCL13"
+      ]
+    },
+    "e330": {
+      "center_gene": "CD247",
+      "members": [
+        "CD247",
+        "CD3D",
+        "CD3E"
+      ]
+    },
+    "e355": {
+      "center_gene": "CDA",
+      "members": [
+        "CDA",
+        "TYMP",
+        "UPP2"
+      ]
+    },
+    "e357": {
+      "center_gene": "CDC20",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "CCNA2",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPM",
+        "ESPL1",
+        "KIF11",
+        "KIF2C",
+        "NEK2",
+        "PLK1",
+        "PTTG1",
+        "SPC24",
+        "SPC25",
+        "TOP2A",
+        "UBE2C"
+      ]
+    },
+    "e358": {
+      "center_gene": "CDC45",
+      "members": [
+        "CDC45",
+        "CDC6",
+        "CDT1",
+        "DBF4",
+        "GINS2",
+        "GINS3",
+        "ORC1"
+      ]
+    },
+    "e359": {
+      "center_gene": "CDC6",
+      "members": [
+        "CCNA2",
+        "CCNB2",
+        "CDC45",
+        "CDC6",
+        "CDK1",
+        "CDKN3",
+        "CDT1",
+        "DBF4",
+        "DTL",
+        "E2F1",
+        "ORC1",
+        "POLE2",
+        "TOP2A"
+      ]
+    },
+    "e361": {
+      "center_gene": "CDCA5",
+      "members": [
+        "BIRC5",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDK1",
+        "CENPF",
+        "CENPM",
+        "ESPL1",
+        "KIF2C",
+        "MAD2L1",
+        "PLK1",
+        "SPC24"
+      ]
+    },
+    "e363": {
+      "center_gene": "CDCA8",
+      "members": [
+        "AURKA",
+        "BIRC5",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPM",
+        "CENPU",
+        "ESPL1",
+        "KIF20A",
+        "KIF2C",
+        "KNTC1",
+        "MAD2L1",
+        "PLK1",
+        "SPC24",
+        "SPC25"
+      ]
+    },
+    "e373": {
+      "center_gene": "CDK1",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNA2",
+        "CCNB2",
+        "CDC20",
+        "CDC6",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CDKN3",
+        "CDT1",
+        "CENPF",
+        "CENPM",
+        "E2F1",
+        "HMMR",
+        "KIF20A",
+        "KNTC1",
+        "MAD2L1",
+        "MPP2",
+        "MYBL2",
+        "NEK2",
+        "ORC1",
+        "PTTG1",
+        "RRM2",
+        "SPC24",
+        "SPC25",
+        "TOP2A",
+        "TPX2",
+        "UBE2C"
+      ]
+    },
+    "e381": {
+      "center_gene": "CDT1",
+      "members": [
+        "CCNA2",
+        "CCNE1",
+        "CDC45",
+        "CDC6",
+        "CDK1",
+        "CDT1",
+        "DBF4",
+        "ORC1"
+      ]
+    },
+    "e386": {
+      "center_gene": "CENPF",
+      "members": [
+        "AURKB",
+        "BIRC5",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPM",
+        "KIF2C",
+        "MAD2L1",
+        "MPP2",
+        "PLK1"
+      ]
+    },
+    "e387": {
+      "center_gene": "CENPH",
+      "members": [
+        "CENPH",
+        "CENPU",
+        "HJURP",
+        "KIF2C",
+        "KNTC1",
+        "MAD2L1",
+        "SPC24"
+      ]
+    },
+    "e388": {
+      "center_gene": "CENPM",
+      "members": [
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPM",
+        "CENPU",
+        "HJURP",
+        "KIF2C"
+      ]
+    },
+    "e389": {
+      "center_gene": "CENPU",
+      "members": [
+        "AURKB",
+        "BIRC5",
+        "CDCA8",
+        "CENPH",
+        "CENPM",
+        "CENPU",
+        "HJURP",
+        "KIF2C",
+        "MAD2L1",
+        "PLK1"
+      ]
+    },
+    "e523": {
+      "center_gene": "CXCL1",
+      "members": [
+        "C7",
+        "CCR5",
+        "CXCL1",
+        "CXCL12",
+        "CXCL8",
+        "CXCR3"
+      ]
+    },
+    "e524": {
+      "center_gene": "CXCL12",
+      "members": [
+        "CCL19",
+        "CCL21",
+        "CCR7",
+        "CXCL1",
+        "CXCL12",
+        "CXCL13",
+        "CXCL8",
+        "CXCR3"
+      ]
+    },
+    "e525": {
+      "center_gene": "CXCL13",
+      "members": [
+        "C7",
+        "CCL19",
+        "CCL21",
+        "CCR5",
+        "CCR7",
+        "CXCL12",
+        "CXCL13",
+        "CXCR3"
+      ]
+    },
+    "e529": {
+      "center_gene": "CXCR3",
+      "members": [
+        "C7",
+        "CCL19",
+        "CCL21",
+        "CXCL1",
+        "CXCL12",
+        "CXCL13",
+        "CXCL8",
+        "CXCR3"
+      ]
+    },
+    "e613": {
+      "center_gene": "E2F1",
+      "members": [
+        "CCNA2",
+        "CCND2",
+        "CCNE1",
+        "CDC6",
+        "CDK1",
+        "CDKN2A",
+        "E2F1",
+        "MYBL2"
+      ]
+    },
+    "e666": {
+      "center_gene": "ERBB4",
+      "members": [
+        "ERBB4",
+        "EREG",
+        "HBEGF"
+      ]
+    },
+    "e673": {
+      "center_gene": "ESPL1",
+      "members": [
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "ESPL1",
+        "KIF2C",
+        "MAD2L1",
+        "PLK1",
+        "PTTG1",
+        "TOP2A",
+        "UBE2C"
+      ]
+    },
+    "e695": {
+      "center_gene": "FAAP24",
+      "members": [
+        "FAAP24",
+        "FANCD2",
+        "FANCI",
+        "UBE2T"
+      ]
+    },
+    "e999": {
+      "center_gene": "IRS1",
+      "members": [
+        "GHR",
+        "IRS1",
+        "JAK3",
+        "SOCS1"
+      ]
+    },
+    "e1013": {
+      "center_gene": "ITGB2",
+      "members": [
+        "C3",
+        "ITGAM",
+        "ITGAX",
+        "ITGB2",
+        "SELP",
+        "SELPLG"
+      ]
+    },
+    "e1063": {
+      "center_gene": "KIF11",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "KIFC1",
+        "MAD2L1",
+        "TPX2"
+      ]
+    },
+    "e1064": {
+      "center_gene": "KIF20A",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CDCA8",
+        "CDK1",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "KIFC1",
+        "PLK1"
+      ]
+    },
+    "e1065": {
+      "center_gene": "KIF2C",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CENPF",
+        "CENPH",
+        "CENPM",
+        "CENPU",
+        "ESPL1",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "KNTC1",
+        "MAD2L1",
+        "SPC24",
+        "SPC25"
+      ]
+    },
+    "e1083": {
+      "center_gene": "KNG1",
+      "members": [
+        "ALB",
+        "BDKRB2",
+        "HRG",
+        "KNG1",
+        "NOS3",
+        "PLG"
+      ]
+    },
+    "e1104": {
+      "center_gene": "LBP",
+      "members": [
+        "EIF1AY",
+        "LBP",
+        "RPL17",
+        "RPL22L1",
+        "RPS17"
+      ]
+    },
+    "e1166": {
+      "center_gene": "MAD2L1",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNB2",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CDKN3",
+        "CENPF",
+        "CENPH",
+        "CENPU",
+        "ESPL1",
+        "HK2",
+        "KIF11",
+        "KIF2C",
+        "KNTC1",
+        "MAD2L1",
+        "NEK2",
+        "PLK1",
+        "SPC25",
+        "UBE2C"
+      ]
+    },
+    "e1224": {
+      "center_gene": "MPP2",
+      "members": [
+        "CDK1",
+        "CENPF",
+        "MPP2",
+        "MYBL2",
+        "NEK2",
+        "PLK1"
+      ]
+    },
+    "e1250": {
+      "center_gene": "MUC13",
+      "members": [
+        "MUC13",
+        "MUC15",
+        "MUC20"
+      ]
+    },
+    "e1257": {
+      "center_gene": "MYBL2",
+      "members": [
+        "CCNA2",
+        "CCNB2",
+        "CDK1",
+        "E2F1",
+        "MPP2",
+        "MYBL2",
+        "PLK1"
+      ]
+    },
+    "e1294": {
+      "center_gene": "NEDD4L",
+      "members": [
+        "NEDD4L",
+        "SCNN1B",
+        "SCNN1G"
+      ]
+    },
+    "e1298": {
+      "center_gene": "NEK2",
+      "members": [
+        "BUB1",
+        "CDC20",
+        "CDK1",
+        "HMMR",
+        "MAD2L1",
+        "MPP2",
+        "NEK2",
+        "PLK1",
+        "TPX2"
+      ]
+    },
+    "e1306": {
+      "center_gene": "NGF",
+      "members": [
+        "NGF",
+        "NGFR",
+        "NTRK2"
+      ]
+    },
+    "e1480": {
+      "center_gene": "PLK1",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BUB1",
+        "CCNA2",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CENPF",
+        "CENPU",
+        "ESPL1",
+        "HMMR",
+        "KIF20A",
+        "MAD2L1",
+        "MPP2",
+        "MYBL2",
+        "NEK2",
+        "PLK1",
+        "SPC24",
+        "TPX2",
+        "UBE2C"
+      ]
+    },
+    "e1546": {
+      "center_gene": "PTGS1",
+      "members": [
+        "ALOX5",
+        "PLA2G4A",
+        "PTGIS",
+        "PTGS1",
+        "TBXAS1"
+      ]
+    },
+    "e1567": {
+      "center_gene": "RAC2",
+      "members": [
+        "NCF1",
+        "NCF2",
+        "NCF4",
+        "RAC2",
+        "SYK",
+        "VAV1"
+      ]
+    },
+    "e1636": {
+      "center_gene": "RRM2",
+      "members": [
+        "CDK1",
+        "CDKN3",
+        "RRM2",
+        "TOP2A",
+        "TYMS"
+      ]
+    },
+    "e1845": {
+      "center_gene": "SPC24",
+      "members": [
+        "AURKB",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPH",
+        "KIF2C",
+        "PLK1",
+        "SPC24",
+        "SPC25"
+      ]
+    },
+    "e1846": {
+      "center_gene": "SPC25",
+      "members": [
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDCA8",
+        "CDK1",
+        "KIF2C",
+        "MAD2L1",
+        "SPC24",
+        "SPC25"
+      ]
+    },
+    "e1900": {
+      "center_gene": "SYK",
+      "members": [
+        "BLNK",
+        "BTK",
+        "CD2",
+        "FCER1G",
+        "FCGR3A",
+        "PLCG2",
+        "RAC2",
+        "SYK",
+        "VAV1"
+      ]
+    },
+    "e2030": {
+      "center_gene": "TOP2A",
+      "members": [
+        "AURKA",
+        "BUB1",
+        "CDC20",
+        "CDC6",
+        "CDK1",
+        "ESPL1",
+        "RRM2",
+        "TOP2A",
+        "TYMS"
+      ]
+    },
+    "e2042": {
+      "center_gene": "TPX2",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "CDK1",
+        "HMMR",
+        "KIF11",
+        "NEK2",
+        "PLK1",
+        "TPX2"
+      ]
+    },
+    "e2087": {
+      "center_gene": "UBE2C",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "CCNA2",
+        "CDC20",
+        "CDK1",
+        "ESPL1",
+        "MAD2L1",
+        "PLK1",
+        "PTTG1",
+        "UBE2C"
+      ]
+    }
+  },
+  "Stage II": {
+    "e81": {
+      "center_gene": "ALB",
+      "members": [
+        "ALB",
+        "APOH",
+        "EGF",
+        "HRG",
+        "KNG1",
+        "PLG"
+      ]
+    },
+    "e90": {
+      "center_gene": "ALOX5",
+      "members": [
+        "ALOX5",
+        "PLA2G4A",
+        "PTGS2"
+      ]
+    },
+    "e98": {
+      "center_gene": "ANGPTL3",
+      "members": [
+        "ANGPTL3",
+        "GPIHBP1",
+        "LPL"
+      ]
+    },
+    "e174": {
+      "center_gene": "ATP6V0A4",
+      "members": [
+        "ATP6V0A4",
+        "ATP6V0D2",
+        "ATP6V1C2",
+        "ATP6V1G3"
+      ]
+    },
+    "e181": {
+      "center_gene": "AURKA",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDCA8",
+        "CDK1",
+        "HMMR",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "MAD2L1",
+        "NEK2",
+        "PLK1",
+        "PTTG1",
+        "TACC1",
+        "TOP2A",
+        "TPX2",
+        "UBE2C"
+      ]
+    },
+    "e182": {
+      "center_gene": "AURKB",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPH",
+        "CENPM",
+        "ESPL1",
+        "KIF20A",
+        "KIF2C",
+        "KNTC1",
+        "MPP2",
+        "PLK1",
+        "PTTG1",
+        "SPC24",
+        "SPC25",
+        "TACC1",
+        "UBE2C"
+      ]
+    },
+    "e211": {
+      "center_gene": "BIRC5",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPH",
+        "CENPM",
+        "ESPL1",
+        "KIF20A",
+        "KIF2C",
+        "MAD2L1",
+        "MPP2",
+        "PLK1",
+        "SPC25"
+      ]
+    },
+    "e229": {
+      "center_gene": "BUB1",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPH",
+        "CENPM",
+        "CENPU",
+        "ESPL1",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "KNTC1",
+        "MAD2L1",
+        "NEK2",
+        "PLK1",
+        "SPC24",
+        "SPC25",
+        "TOP2A"
+      ]
+    },
+    "e263": {
+      "center_gene": "C7",
+      "members": [
+        "C7",
+        "CCL21",
+        "CCR5",
+        "CCR7",
+        "CXCL1",
+        "CXCL12",
+        "CXCL13",
+        "CXCL5",
+        "CXCL8",
+        "CXCR3"
+      ]
+    },
+    "e271": {
+      "center_gene": "CACNA2D3",
+      "members": [
+        "CACNA2D3",
+        "CACNB3",
+        "HPCA"
+      ]
+    },
+    "e276": {
+      "center_gene": "CALCA",
+      "members": [
+        "CALCA",
+        "CALCRL",
+        "RAMP2",
+        "RAMP3"
+      ]
+    },
+    "e316": {
+      "center_gene": "CCNA2",
+      "members": [
+        "CCNA2",
+        "CCNB2",
+        "CCNE1",
+        "CDC20",
+        "CDC6",
+        "CDK1",
+        "CDKN3",
+        "CDT1",
+        "E2F1",
+        "MAD2L1",
+        "MPP2",
+        "MYBL2",
+        "ORC1",
+        "PLK1",
+        "UBE2C",
+        "WEE1"
+      ]
+    },
+    "e317": {
+      "center_gene": "CCNB2",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNA2",
+        "CCNB2",
+        "CDC20",
+        "CDC6",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CDKN3",
+        "CENPF",
+        "CENPM",
+        "CENPU",
+        "KIF11",
+        "KIF2C",
+        "KNTC1",
+        "MAD2L1",
+        "MPP2",
+        "MYBL2",
+        "PLK1",
+        "SPC25"
+      ]
+    },
+    "e323": {
+      "center_gene": "CCR5",
+      "members": [
+        "C7",
+        "CCL19",
+        "CCL21",
+        "CCL4",
+        "CCL4L2",
+        "CCR5",
+        "CXCL1",
+        "CXCL12",
+        "CXCL13"
+      ]
+    },
+    "e341": {
+      "center_gene": "CD3E",
+      "members": [
+        "CD247",
+        "CD3D",
+        "CD3E",
+        "ZAP70"
+      ]
+    },
+    "e355": {
+      "center_gene": "CDA",
+      "members": [
+        "CDA",
+        "TYMP",
+        "UPP2"
+      ]
+    },
+    "e357": {
+      "center_gene": "CDC20",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNA2",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPM",
+        "ESPL1",
+        "KIF11",
+        "KIF2C",
+        "MAD2L1",
+        "NEK2",
+        "PLK1",
+        "PTTG1",
+        "SPC24",
+        "SPC25",
+        "TOP2A",
+        "UBE2C"
+      ]
+    },
+    "e359": {
+      "center_gene": "CDC6",
+      "members": [
+        "CCNA2",
+        "CCNB2",
+        "CCNE1",
+        "CDC45",
+        "CDC6",
+        "CDK1",
+        "CDKN3",
+        "CDT1",
+        "DBF4",
+        "DTL",
+        "E2F1",
+        "ORC1",
+        "POLE2",
+        "TOP2A"
+      ]
+    },
+    "e363": {
+      "center_gene": "CDCA8",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPM",
+        "CENPU",
+        "ESPL1",
+        "KIF20A",
+        "KIF2C",
+        "MAD2L1",
+        "PLK1",
+        "SPC24",
+        "SPC25"
+      ]
+    },
+    "e373": {
+      "center_gene": "CDK1",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNA2",
+        "CCNB2",
+        "CDC20",
+        "CDC6",
+        "CDCA8",
+        "CDK1",
+        "CDKN3",
+        "CDT1",
+        "CENPF",
+        "CENPM",
+        "CENPU",
+        "E2F1",
+        "HMMR",
+        "KIF11",
+        "KIF20A",
+        "KNTC1",
+        "MAD2L1",
+        "MPP2",
+        "MYBL2",
+        "NEK2",
+        "ORC1",
+        "PTTG1",
+        "RRM2",
+        "SPC24",
+        "SPC25",
+        "TOP2A",
+        "TPX2",
+        "UBE2C",
+        "WEE1"
+      ]
+    },
+    "e379": {
+      "center_gene": "CDKN3",
+      "members": [
+        "CCNA2",
+        "CCNB2",
+        "CCNE1",
+        "CDC6",
+        "CDK1",
+        "CDKN3",
+        "MAD2L1",
+        "RRM2"
+      ]
+    },
+    "e386": {
+      "center_gene": "CENPF",
+      "members": [
+        "BIRC5",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPH",
+        "CENPM",
+        "CENPU",
+        "KIF2C",
+        "KNTC1",
+        "MAD2L1",
+        "PLK1"
+      ]
+    },
+    "e387": {
+      "center_gene": "CENPH",
+      "members": [
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CENPF",
+        "CENPH",
+        "CENPM",
+        "CENPU",
+        "HJURP",
+        "KNTC1",
+        "MAD2L1",
+        "SPC24"
+      ]
+    },
+    "e388": {
+      "center_gene": "CENPM",
+      "members": [
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPH",
+        "CENPM",
+        "CENPU",
+        "HJURP",
+        "KIF2C",
+        "MAD2L1"
+      ]
+    },
+    "e389": {
+      "center_gene": "CENPU",
+      "members": [
+        "BUB1",
+        "CCNB2",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPH",
+        "CENPM",
+        "CENPU",
+        "HJURP",
+        "KIF2C",
+        "KNTC1",
+        "MAD2L1",
+        "PLK1"
+      ]
+    },
+    "e524": {
+      "center_gene": "CXCL12",
+      "members": [
+        "C7",
+        "CCL19",
+        "CCL21",
+        "CCR5",
+        "CXCL1",
+        "CXCL12",
+        "CXCL13",
+        "CXCL5",
+        "CXCL8",
+        "CXCR3"
+      ]
+    },
+    "e525": {
+      "center_gene": "CXCL13",
+      "members": [
+        "C7",
+        "CCL19",
+        "CCL21",
+        "CCR5",
+        "CCR7",
+        "CXCL12",
+        "CXCL13",
+        "CXCR3"
+      ]
+    },
+    "e613": {
+      "center_gene": "E2F1",
+      "members": [
+        "CCNA2",
+        "CCND2",
+        "CCNE1",
+        "CDC6",
+        "CDK1",
+        "CDKN2A",
+        "E2F1",
+        "MYBL2"
+      ]
+    },
+    "e666": {
+      "center_gene": "ERBB4",
+      "members": [
+        "ERBB4",
+        "EREG",
+        "HBEGF"
+      ]
+    },
+    "e723": {
+      "center_gene": "FANCD2",
+      "members": [
+        "BRCA1",
+        "FAAP24",
+        "FANCD2",
+        "FANCI"
+      ]
+    },
+    "e998": {
+      "center_gene": "IRF9",
+      "members": [
+        "IRF9",
+        "ISG20",
+        "OASL"
+      ]
+    },
+    "e999": {
+      "center_gene": "IRS1",
+      "members": [
+        "GHR",
+        "IRS1",
+        "JAK3",
+        "SOCS1"
+      ]
+    },
+    "e1009": {
+      "center_gene": "ITGAD",
+      "members": [
+        "ITGAD",
+        "ITGB2",
+        "L1CAM"
+      ]
+    },
+    "e1063": {
+      "center_gene": "KIF11",
+      "members": [
+        "AURKA",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDK1",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "KIFC1",
+        "PLK1",
+        "TPX2"
+      ]
+    },
+    "e1064": {
+      "center_gene": "KIF20A",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CDCA8",
+        "CDK1",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "KIFC1",
+        "PLK1"
+      ]
+    },
+    "e1065": {
+      "center_gene": "KIF2C",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDCA8",
+        "CENPF",
+        "CENPM",
+        "CENPU",
+        "ESPL1",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "KNTC1",
+        "PLK1",
+        "SPC24",
+        "SPC25"
+      ]
+    },
+    "e1083": {
+      "center_gene": "KNG1",
+      "members": [
+        "ALB",
+        "BDKRB2",
+        "EGF",
+        "HRG",
+        "KNG1",
+        "NOS3",
+        "PLG"
+      ]
+    },
+    "e1084": {
+      "center_gene": "KNTC1",
+      "members": [
+        "AURKB",
+        "BUB1",
+        "CCNB2",
+        "CDK1",
+        "CENPF",
+        "CENPH",
+        "CENPU",
+        "KIF2C",
+        "KNTC1"
+      ]
+    },
+    "e1104": {
+      "center_gene": "LBP",
+      "members": [
+        "EIF1AY",
+        "LBP",
+        "RPL17",
+        "RPS17"
+      ]
+    },
+    "e1166": {
+      "center_gene": "MAD2L1",
+      "members": [
+        "AURKA",
+        "BIRC5",
+        "BUB1",
+        "CCNA2",
+        "CCNB2",
+        "CDC20",
+        "CDCA8",
+        "CDK1",
+        "CDKN3",
+        "CENPF",
+        "CENPH",
+        "CENPM",
+        "CENPU",
+        "ESPL1",
+        "HK2",
+        "MAD2L1",
+        "NEK2",
+        "PLK1",
+        "SPC25",
+        "UBE2C"
+      ]
+    },
+    "e1250": {
+      "center_gene": "MUC13",
+      "members": [
+        "MUC13",
+        "MUC15",
+        "MUC20",
+        "MUC3A"
+      ]
+    },
+    "e1285": {
+      "center_gene": "NCF2",
+      "members": [
+        "NCF1",
+        "NCF2",
+        "NCF4",
+        "RAC2",
+        "VAV1"
+      ]
+    },
+    "e1294": {
+      "center_gene": "NEDD4L",
+      "members": [
+        "NEDD4L",
+        "SCNN1B",
+        "SCNN1G"
+      ]
+    },
+    "e1306": {
+      "center_gene": "NGF",
+      "members": [
+        "NGF",
+        "NGFR",
+        "NTRK2"
+      ]
+    },
+    "e1480": {
+      "center_gene": "PLK1",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNA2",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CENPF",
+        "CENPU",
+        "ESPL1",
+        "HK2",
+        "HMMR",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "MAD2L1",
+        "MPP2",
+        "MYBL2",
+        "NEK2",
+        "PLK1",
+        "PTTG1",
+        "SPC24",
+        "TPX2",
+        "UBE2C",
+        "WEE1"
+      ]
+    },
+    "e1900": {
+      "center_gene": "SYK",
+      "members": [
+        "BLNK",
+        "BTK",
+        "CD2",
+        "FCER1G",
+        "FCGR3A",
+        "PLCG2",
+        "SYK",
+        "VAV1"
+      ]
+    },
+    "e2023": {
+      "center_gene": "TNNC1",
+      "members": [
+        "TNNC1",
+        "TNNI3",
+        "TNNT1"
+      ]
+    },
+    "e2030": {
+      "center_gene": "TOP2A",
+      "members": [
+        "AURKA",
+        "BUB1",
+        "CDC20",
+        "CDC6",
+        "CDK1",
+        "ESPL1",
+        "TOP2A"
+      ]
+    },
+    "e2112": {
+      "center_gene": "VAV1",
+      "members": [
+        "BLNK",
+        "BTK",
+        "NCF2",
+        "RAC2",
+        "SYK",
+        "VAV1"
+      ]
+    }
+  },
+  "Stage III": {
+    "e81": {
+      "center_gene": "ALB",
+      "members": [
+        "ALB",
+        "EGF",
+        "HRG",
+        "KNG1",
+        "TRPM2"
+      ]
+    },
+    "e90": {
+      "center_gene": "ALOX5",
+      "members": [
+        "ALOX5",
+        "PLA2G4A",
+        "PTGS2"
+      ]
+    },
+    "e98": {
+      "center_gene": "ANGPTL3",
+      "members": [
+        "ANGPTL3",
+        "GPIHBP1",
+        "LPL"
+      ]
+    },
+    "e174": {
+      "center_gene": "ATP6V0A4",
+      "members": [
+        "ATP6V0A4",
+        "ATP6V0D2",
+        "ATP6V1C2",
+        "ATP6V1G3"
+      ]
+    },
+    "e181": {
+      "center_gene": "AURKA",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDCA8",
+        "CDK1",
+        "HMMR",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "MAD2L1",
+        "NEK2",
+        "PLK1",
+        "PTTG1",
+        "TACC1",
+        "TOP2A",
+        "TPX2",
+        "UBE2C"
+      ]
+    },
+    "e182": {
+      "center_gene": "AURKB",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPH",
+        "CENPM",
+        "CENPU",
+        "ESPL1",
+        "HK2",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "KNTC1",
+        "MPP2",
+        "PLK1",
+        "PTTG1",
+        "SPC24",
+        "SPC25",
+        "TACC1",
+        "TPX2",
+        "UBE2C"
+      ]
+    },
+    "e211": {
+      "center_gene": "BIRC5",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPH",
+        "CENPM",
+        "ESPL1",
+        "KIF20A",
+        "KIF2C",
+        "MAD2L1",
+        "MPP2",
+        "PLK1",
+        "SPC25"
+      ]
+    },
+    "e229": {
+      "center_gene": "BUB1",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPH",
+        "CENPM",
+        "CENPU",
+        "ESPL1",
+        "HK2",
+        "KIF11",
+        "KIF2C",
+        "KNTC1",
+        "MAD2L1",
+        "NEK2",
+        "PLK1",
+        "SPC24",
+        "SPC25",
+        "TOP2A"
+      ]
+    },
+    "e252": {
+      "center_gene": "C3",
+      "members": [
+        "C2",
+        "C3",
+        "C5",
+        "ITGAM",
+        "ITGAX",
+        "ITGB2"
+      ]
+    },
+    "e263": {
+      "center_gene": "C7",
+      "members": [
+        "C7",
+        "CCL19",
+        "CCL21",
+        "CCR5",
+        "CCR7",
+        "CXCL1",
+        "CXCL12",
+        "CXCL13",
+        "CXCL5",
+        "CXCL8",
+        "CXCR3",
+        "CXCR6"
+      ]
+    },
+    "e271": {
+      "center_gene": "CACNA2D3",
+      "members": [
+        "CACNA2D3",
+        "CACNB3",
+        "HPCA"
+      ]
+    },
+    "e276": {
+      "center_gene": "CALCA",
+      "members": [
+        "CALCA",
+        "CALCRL",
+        "RAMP3"
+      ]
+    },
+    "e316": {
+      "center_gene": "CCNA2",
+      "members": [
+        "CCNA2",
+        "CCNB2",
+        "CCNE1",
+        "CDC20",
+        "CDC6",
+        "CDK1",
+        "CDKN3",
+        "CDT1",
+        "E2F1",
+        "MAD2L1",
+        "MPP2",
+        "MYBL2",
+        "ORC1",
+        "PLK1",
+        "UBE2C",
+        "WEE1"
+      ]
+    },
+    "e355": {
+      "center_gene": "CDA",
+      "members": [
+        "CDA",
+        "TYMP",
+        "UPP2"
+      ]
+    },
+    "e357": {
+      "center_gene": "CDC20",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNA2",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPM",
+        "ESPL1",
+        "KIF11",
+        "KIF2C",
+        "MAD2L1",
+        "NEK2",
+        "PLK1",
+        "PTTG1",
+        "SPC24",
+        "SPC25",
+        "TOP2A",
+        "UBE2C"
+      ]
+    },
+    "e359": {
+      "center_gene": "CDC6",
+      "members": [
+        "CCNA2",
+        "CCNB2",
+        "CCNE1",
+        "CDC45",
+        "CDC6",
+        "CDK1",
+        "CDKN3",
+        "CDT1",
+        "DBF4",
+        "DTL",
+        "E2F1",
+        "ORC1",
+        "POLE2",
+        "TOP2A"
+      ]
+    },
+    "e373": {
+      "center_gene": "CDK1",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNA2",
+        "CCNB2",
+        "CDC20",
+        "CDC6",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CDKN3",
+        "CDT1",
+        "CENPF",
+        "CENPM",
+        "CENPU",
+        "HMMR",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "KNTC1",
+        "MAD2L1",
+        "MPP2",
+        "MYBL2",
+        "NEK2",
+        "ORC1",
+        "PLK1",
+        "RRM2",
+        "SPC25",
+        "TOP2A",
+        "TPX2",
+        "UBE2C",
+        "WEE1"
+      ]
+    },
+    "e379": {
+      "center_gene": "CDKN3",
+      "members": [
+        "CCNA2",
+        "CCNB2",
+        "CCNE1",
+        "CDC6",
+        "CDK1",
+        "CDKN3",
+        "MAD2L1",
+        "RRM2"
+      ]
+    },
+    "e387": {
+      "center_gene": "CENPH",
+      "members": [
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CENPF",
+        "CENPH",
+        "CENPM",
+        "HJURP",
+        "KIF2C",
+        "MAD2L1",
+        "SPC24"
+      ]
+    },
+    "e388": {
+      "center_gene": "CENPM",
+      "members": [
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPH",
+        "CENPM",
+        "CENPU",
+        "HJURP",
+        "KIF2C",
+        "MAD2L1"
+      ]
+    },
+    "e389": {
+      "center_gene": "CENPU",
+      "members": [
+        "AURKB",
+        "BUB1",
+        "CCNB2",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPM",
+        "CENPU",
+        "HJURP",
+        "KIF2C",
+        "KNTC1",
+        "MAD2L1",
+        "PLK1"
+      ]
+    },
+    "e631": {
+      "center_gene": "EGF",
+      "members": [
+        "ALB",
+        "EGF",
+        "KNG1",
+        "PLG",
+        "TRPM2"
+      ]
+    },
+    "e666": {
+      "center_gene": "ERBB4",
+      "members": [
+        "ERBB4",
+        "EREG",
+        "HBEGF"
+      ]
+    },
+    "e723": {
+      "center_gene": "FANCD2",
+      "members": [
+        "BRCA1",
+        "FANCD2",
+        "FANCI",
+        "UBE2T"
+      ]
+    },
+    "e998": {
+      "center_gene": "IRF9",
+      "members": [
+        "IRF9",
+        "ISG20",
+        "OASL"
+      ]
+    },
+    "e999": {
+      "center_gene": "IRS1",
+      "members": [
+        "GHR",
+        "IRS1",
+        "JAK3",
+        "SOCS1"
+      ]
+    },
+    "e1013": {
+      "center_gene": "ITGB2",
+      "members": [
+        "C3",
+        "ITGAM",
+        "ITGAX",
+        "ITGB2",
+        "SELP",
+        "SELPLG"
+      ]
+    },
+    "e1063": {
+      "center_gene": "KIF11",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDK1",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "KIFC1",
+        "MAD2L1",
+        "PLK1",
+        "TPX2"
+      ]
+    },
+    "e1064": {
+      "center_gene": "KIF20A",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "CDCA8",
+        "CDK1",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "KIFC1",
+        "PLK1"
+      ]
+    },
+    "e1065": {
+      "center_gene": "KIF2C",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPH",
+        "CENPM",
+        "CENPU",
+        "ESPL1",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "KNTC1",
+        "MAD2L1",
+        "PLK1",
+        "SPC24",
+        "SPC25"
+      ]
+    },
+    "e1083": {
+      "center_gene": "KNG1",
+      "members": [
+        "ALB",
+        "BDKRB2",
+        "EGF",
+        "HRG",
+        "KNG1",
+        "NOS3",
+        "PLG"
+      ]
+    },
+    "e1104": {
+      "center_gene": "LBP",
+      "members": [
+        "EIF1AY",
+        "LBP",
+        "RPL17",
+        "RPL22L1",
+        "RPS17"
+      ]
+    },
+    "e1166": {
+      "center_gene": "MAD2L1",
+      "members": [
+        "AURKA",
+        "BIRC5",
+        "BUB1",
+        "CCNA2",
+        "CCNB2",
+        "CDC20",
+        "CDK1",
+        "CDKN3",
+        "CENPF",
+        "CENPH",
+        "CENPM",
+        "CENPU",
+        "ESPL1",
+        "HK2",
+        "KIF11",
+        "KIF2C",
+        "KNTC1",
+        "MAD2L1",
+        "NEK2",
+        "PLK1",
+        "SPC25",
+        "UBE2C"
+      ]
+    },
+    "e1250": {
+      "center_gene": "MUC13",
+      "members": [
+        "MUC13",
+        "MUC15",
+        "MUC20",
+        "MUC3A"
+      ]
+    },
+    "e1285": {
+      "center_gene": "NCF2",
+      "members": [
+        "NCF1",
+        "NCF2",
+        "NCF4",
+        "RAC2",
+        "VAV1"
+      ]
+    },
+    "e1294": {
+      "center_gene": "NEDD4L",
+      "members": [
+        "NEDD4L",
+        "SCNN1B",
+        "SCNN1G"
+      ]
+    },
+    "e1306": {
+      "center_gene": "NGF",
+      "members": [
+        "NGF",
+        "NGFR",
+        "NTRK2"
+      ]
+    },
+    "e1480": {
+      "center_gene": "PLK1",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNA2",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPU",
+        "ESPL1",
+        "HK2",
+        "HMMR",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "MAD2L1",
+        "MPP2",
+        "MYBL2",
+        "NEK2",
+        "PLK1",
+        "PTTG1",
+        "SPC24",
+        "TPX2",
+        "UBE2C",
+        "WEE1"
+      ]
+    },
+    "e1545": {
+      "center_gene": "PTGIS",
+      "members": [
+        "PTGIS",
+        "PTGS1",
+        "TBXAS1"
+      ]
+    },
+    "e1900": {
+      "center_gene": "SYK",
+      "members": [
+        "BLNK",
+        "BTK",
+        "PLCG2",
+        "SYK",
+        "VAV1"
+      ]
+    },
+    "e2023": {
+      "center_gene": "TNNC1",
+      "members": [
+        "TNNC1",
+        "TNNI2",
+        "TNNI3",
+        "TNNT1"
+      ]
+    },
+    "e2030": {
+      "center_gene": "TOP2A",
+      "members": [
+        "AURKA",
+        "BUB1",
+        "CDC20",
+        "CDC6",
+        "CDK1",
+        "ESPL1",
+        "TOP2A"
+      ]
+    },
+    "e2112": {
+      "center_gene": "VAV1",
+      "members": [
+        "BTK",
+        "NCF2",
+        "RAC2",
+        "SYK",
+        "VAV1"
+      ]
+    }
+  },
+  "Stage IV": {
+    "e81": {
+      "center_gene": "ALB",
+      "members": [
+        "ALB",
+        "EGF",
+        "HRG",
+        "KNG1",
+        "TRPM2"
+      ]
+    },
+    "e90": {
+      "center_gene": "ALOX5",
+      "members": [
+        "ALOX5",
+        "PLA2G4A",
+        "PTGS1",
+        "PTGS2"
+      ]
+    },
+    "e98": {
+      "center_gene": "ANGPTL3",
+      "members": [
+        "ANGPTL3",
+        "GPIHBP1",
+        "LPL"
+      ]
+    },
+    "e174": {
+      "center_gene": "ATP6V0A4",
+      "members": [
+        "ATP6V0A4",
+        "ATP6V0D2",
+        "ATP6V1C2",
+        "ATP6V1G3"
+      ]
+    },
+    "e181": {
+      "center_gene": "AURKA",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDCA8",
+        "CDK1",
+        "HMMR",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "MAD2L1",
+        "NEK2",
+        "PLK1",
+        "PTTG1",
+        "TACC1",
+        "TOP2A",
+        "TPX2",
+        "UBE2C"
+      ]
+    },
+    "e182": {
+      "center_gene": "AURKB",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPH",
+        "CENPM",
+        "CENPU",
+        "ESPL1",
+        "HK2",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "KNTC1",
+        "MAD2L1",
+        "MPP2",
+        "PLK1",
+        "PTTG1",
+        "SPC24",
+        "SPC25",
+        "TACC1",
+        "TPX2",
+        "UBE2C"
+      ]
+    },
+    "e211": {
+      "center_gene": "BIRC5",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPH",
+        "CENPM",
+        "CENPU",
+        "ESPL1",
+        "KIF20A",
+        "KIF2C",
+        "MAD2L1",
+        "MPP2",
+        "PLK1",
+        "SPC25"
+      ]
+    },
+    "e229": {
+      "center_gene": "BUB1",
+      "members": [
+        "AURKA",
+        "BIRC5",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPH",
+        "CENPM",
+        "CENPU",
+        "ESPL1",
+        "HK2",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "KNTC1",
+        "MAD2L1",
+        "NEK2",
+        "PLK1",
+        "SPC24",
+        "SPC25",
+        "TOP2A"
+      ]
+    },
+    "e252": {
+      "center_gene": "C3",
+      "members": [
+        "C2",
+        "C3",
+        "C5",
+        "ITGAM",
+        "ITGB2"
+      ]
+    },
+    "e263": {
+      "center_gene": "C7",
+      "members": [
+        "C7",
+        "CCL19",
+        "CCL21",
+        "CCR5",
+        "CXCL1",
+        "CXCL12",
+        "CXCL13",
+        "CXCL8",
+        "CXCR3"
+      ]
+    },
+    "e271": {
+      "center_gene": "CACNA2D3",
+      "members": [
+        "CACNA2D3",
+        "CACNB3",
+        "HPCA"
+      ]
+    },
+    "e276": {
+      "center_gene": "CALCA",
+      "members": [
+        "CALCA",
+        "CALCRL",
+        "RAMP1",
+        "RAMP3"
+      ]
+    },
+    "e307": {
+      "center_gene": "CCL19",
+      "members": [
+        "C7",
+        "CCL19",
+        "CCR5",
+        "CCR7",
+        "CXCL12",
+        "CXCL13",
+        "CXCR3"
+      ]
+    },
+    "e308": {
+      "center_gene": "CCL21",
+      "members": [
+        "C7",
+        "CCL21",
+        "CCR5",
+        "CCR7",
+        "CXCL12",
+        "CXCL13",
+        "CXCR3"
+      ]
+    },
+    "e316": {
+      "center_gene": "CCNA2",
+      "members": [
+        "CCNA2",
+        "CCNB2",
+        "CCNE1",
+        "CDC20",
+        "CDC6",
+        "CDK1",
+        "CDKN3",
+        "E2F1",
+        "MAD2L1",
+        "MPP2",
+        "MYBL2",
+        "ORC1",
+        "PLK1",
+        "UBE2C",
+        "WEE1"
+      ]
+    },
+    "e324": {
+      "center_gene": "CCR7",
+      "members": [
+        "CCL19",
+        "CCL21",
+        "CCR7",
+        "CXCL12",
+        "CXCL13"
+      ]
+    },
+    "e330": {
+      "center_gene": "CD247",
+      "members": [
+        "CD247",
+        "CD3D",
+        "CD3E",
+        "ZAP70"
+      ]
+    },
+    "e355": {
+      "center_gene": "CDA",
+      "members": [
+        "CDA",
+        "TYMP",
+        "UPP2"
+      ]
+    },
+    "e357": {
+      "center_gene": "CDC20",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNA2",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPM",
+        "ESPL1",
+        "KIF11",
+        "KIF2C",
+        "MAD2L1",
+        "NEK2",
+        "PLK1",
+        "PTTG1",
+        "SPC24",
+        "SPC25",
+        "TOP2A",
+        "UBE2C"
+      ]
+    },
+    "e358": {
+      "center_gene": "CDC45",
+      "members": [
+        "CDC45",
+        "CDC6",
+        "CDT1",
+        "DBF4",
+        "GINS2",
+        "GINS3",
+        "ORC1",
+        "POLE2"
+      ]
+    },
+    "e359": {
+      "center_gene": "CDC6",
+      "members": [
+        "CCNA2",
+        "CCNB2",
+        "CCNE1",
+        "CDC45",
+        "CDC6",
+        "CDK1",
+        "CDKN3",
+        "CDT1",
+        "DBF4",
+        "DTL",
+        "E2F1",
+        "ORC1",
+        "POLE2",
+        "TOP2A"
+      ]
+    },
+    "e373": {
+      "center_gene": "CDK1",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNA2",
+        "CCNB2",
+        "CDC20",
+        "CDC6",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CDKN3",
+        "CDT1",
+        "CENPF",
+        "CENPM",
+        "CENPU",
+        "E2F1",
+        "HMMR",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "KNTC1",
+        "MAD2L1",
+        "MPP2",
+        "MYBL2",
+        "NEK2",
+        "ORC1",
+        "PLK1",
+        "RRM2",
+        "SPC25",
+        "TOP2A",
+        "TPX2",
+        "UBE2C",
+        "WEE1"
+      ]
+    },
+    "e379": {
+      "center_gene": "CDKN3",
+      "members": [
+        "CCNA2",
+        "CCNB2",
+        "CCNE1",
+        "CDC6",
+        "CDK1",
+        "CDKN3",
+        "MAD2L1",
+        "RRM2"
+      ]
+    },
+    "e386": {
+      "center_gene": "CENPF",
+      "members": [
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPH",
+        "CENPM",
+        "CENPU",
+        "KIF2C",
+        "KNTC1",
+        "MAD2L1",
+        "MPP2",
+        "PLK1"
+      ]
+    },
+    "e387": {
+      "center_gene": "CENPH",
+      "members": [
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CENPF",
+        "CENPH",
+        "CENPM",
+        "HJURP",
+        "KIF2C",
+        "KNTC1",
+        "MAD2L1",
+        "SPC24"
+      ]
+    },
+    "e388": {
+      "center_gene": "CENPM",
+      "members": [
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPH",
+        "CENPM",
+        "CENPU",
+        "HJURP",
+        "KIF2C",
+        "MAD2L1"
+      ]
+    },
+    "e389": {
+      "center_gene": "CENPU",
+      "members": [
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNB2",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPM",
+        "CENPU",
+        "HJURP",
+        "KIF2C",
+        "KNTC1",
+        "MAD2L1",
+        "PLK1"
+      ]
+    },
+    "e524": {
+      "center_gene": "CXCL12",
+      "members": [
+        "C7",
+        "CCL19",
+        "CCL21",
+        "CCR5",
+        "CCR7",
+        "CXCL12"
+      ]
+    },
+    "e525": {
+      "center_gene": "CXCL13",
+      "members": [
+        "C7",
+        "CCL19",
+        "CCL21",
+        "CCR5",
+        "CCR7",
+        "CXCL13",
+        "CXCR3"
+      ]
+    },
+    "e613": {
+      "center_gene": "E2F1",
+      "members": [
+        "CCNA2",
+        "CCND2",
+        "CDC6",
+        "CDK1",
+        "CDKN2A",
+        "E2F1",
+        "MYBL2"
+      ]
+    },
+    "e631": {
+      "center_gene": "EGF",
+      "members": [
+        "ALB",
+        "EGF",
+        "KNG1",
+        "PLG",
+        "TRPM2"
+      ]
+    },
+    "e666": {
+      "center_gene": "ERBB4",
+      "members": [
+        "ERBB4",
+        "EREG",
+        "HBEGF"
+      ]
+    },
+    "e723": {
+      "center_gene": "FANCD2",
+      "members": [
+        "FANCD2",
+        "FANCI",
+        "UBE2T"
+      ]
+    },
+    "e737": {
+      "center_gene": "FCGR1A",
+      "members": [
+        "FCGR1A",
+        "FCGR3A",
+        "HCK"
+      ]
+    },
+    "e999": {
+      "center_gene": "IRS1",
+      "members": [
+        "GHR",
+        "IRS1",
+        "JAK3",
+        "SOCS1"
+      ]
+    },
+    "e1013": {
+      "center_gene": "ITGB2",
+      "members": [
+        "C3",
+        "ITGAM",
+        "ITGB2",
+        "SELP",
+        "SELPLG"
+      ]
+    },
+    "e1063": {
+      "center_gene": "KIF11",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDK1",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "KIFC1",
+        "MAD2L1",
+        "PLK1",
+        "TPX2"
+      ]
+    },
+    "e1064": {
+      "center_gene": "KIF20A",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CDCA8",
+        "CDK1",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "KIFC1",
+        "PLK1"
+      ]
+    },
+    "e1065": {
+      "center_gene": "KIF2C",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPH",
+        "CENPM",
+        "CENPU",
+        "ESPL1",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "MAD2L1",
+        "PLK1",
+        "SPC24",
+        "SPC25"
+      ]
+    },
+    "e1083": {
+      "center_gene": "KNG1",
+      "members": [
+        "ALB",
+        "BDKRB2",
+        "EGF",
+        "HRG",
+        "KNG1",
+        "NOS3",
+        "PLG"
+      ]
+    },
+    "e1104": {
+      "center_gene": "LBP",
+      "members": [
+        "EIF1AY",
+        "LBP",
+        "RPL17",
+        "RPS17"
+      ]
+    },
+    "e1166": {
+      "center_gene": "MAD2L1",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNA2",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDK1",
+        "CDKN3",
+        "CENPF",
+        "CENPH",
+        "CENPM",
+        "CENPU",
+        "ESPL1",
+        "HK2",
+        "KIF11",
+        "KIF2C",
+        "MAD2L1",
+        "NEK2",
+        "PLK1",
+        "SPC25",
+        "UBE2C"
+      ]
+    },
+    "e1250": {
+      "center_gene": "MUC13",
+      "members": [
+        "MUC13",
+        "MUC15",
+        "MUC20",
+        "MUC3A"
+      ]
+    },
+    "e1306": {
+      "center_gene": "NGF",
+      "members": [
+        "NGF",
+        "NGFR",
+        "NTRK2"
+      ]
+    },
+    "e1467": {
+      "center_gene": "PLCG2",
+      "members": [
+        "BLNK",
+        "BTK",
+        "FCER1G",
+        "PLCG2",
+        "SYK"
+      ]
+    },
+    "e1480": {
+      "center_gene": "PLK1",
+      "members": [
+        "AURKA",
+        "AURKB",
+        "BIRC5",
+        "BUB1",
+        "CCNA2",
+        "CCNB2",
+        "CDC20",
+        "CDCA5",
+        "CDCA8",
+        "CDK1",
+        "CENPF",
+        "CENPU",
+        "ESPL1",
+        "HK2",
+        "HMMR",
+        "KIF11",
+        "KIF20A",
+        "KIF2C",
+        "MAD2L1",
+        "MPP2",
+        "MYBL2",
+        "NEK2",
+        "PLK1",
+        "PTTG1",
+        "SPC24",
+        "TPX2",
+        "UBE2C",
+        "WEE1"
+      ]
+    },
+    "e1567": {
+      "center_gene": "RAC2",
+      "members": [
+        "NCF1",
+        "NCF2",
+        "RAC2",
+        "SYK",
+        "VAV1"
+      ]
+    },
+    "e1900": {
+      "center_gene": "SYK",
+      "members": [
+        "BLNK",
+        "FCER1G",
+        "PLCG2",
+        "RAC2",
+        "SYK",
+        "VAV1"
+      ]
+    },
+    "e2023": {
+      "center_gene": "TNNC1",
+      "members": [
+        "TNNC1",
+        "TNNI3",
+        "TNNT1"
+      ]
+    },
+    "e2030": {
+      "center_gene": "TOP2A",
+      "members": [
+        "AURKA",
+        "BUB1",
+        "CDC20",
+        "CDC6",
+        "CDK1",
+        "ESPL1",
+        "TOP2A"
+      ]
+    }
+  }
+}
